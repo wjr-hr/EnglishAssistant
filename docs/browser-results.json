@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-30T09:19:26.403Z",
+  "checks": [
+    {
+      "name": "Library loads four original articles and zero learning records",
+      "passed": true
+    },
+    {
+      "name": "Difficulty filtering and title search",
+      "passed": true
+    },
+    {
+      "name": "Font size and line height survive reload",
+      "passed": true
+    },
+    {
+      "name": "Selected word lookup preserves source sentence and saves vocabulary",
+      "passed": true
+    },
+    {
+      "name": "Unknown word can be saved with a manually supplied meaning",
+      "passed": true
+    },
+    {
+      "name": "Article completion persists on server",
+      "passed": true
+    },
+    {
+      "name": "Review flip, rating and next due dates form a complete loop",
+      "passed": true
+    },
+    {
+      "name": "Vocabulary CSV downloads",
+      "passed": true
+    },
+    {
+      "name": "Eligible check-in appears in calendar",
+      "passed": true
+    },
+    {
+      "name": "Article import opens a real stored article",
+      "passed": true
+    },
+    {
+      "name": "Article deletion requires confirmation and preserves vocabulary",
+      "passed": true
+    },
+    {
+      "name": "Manual mastery changes are stored",
+      "passed": true
+    },
+    {
+      "name": "Full JSON learning-data export downloads",
+      "passed": true
+    },
+    {
+      "name": "Imported markup is escaped as text",
+      "passed": true
+    },
+    {
+      "name": "390 px mobile library and reader have no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "390 px mobile calendar has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "No uncaught browser JavaScript errors",
+      "passed": true
+    }
+  ],
+  "browser": "158.0.8127.88",
+  "recorded": true
+}

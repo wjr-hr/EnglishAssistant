@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174b41">
+  <meta name="description" content="阅界 ReadScope：阅读英文、积累词汇、按时复习。数据保存在本机的外刊学习助手。">
+  <title>阅界 ReadScope · 外刊学习助手</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <aside class="sidebar">
+    <a class="brand" href="#library"><img src="/favicon.svg" width="38" height="38" alt=""><span>阅界<span class="brand-en">READSCOPE</span></span></a>
+    <div class="sidebar-label">我的学习空间</div>
+    <nav aria-label="主导航">
+      <a href="#library" data-nav="library"><span class="nav-icon">▤</span>文章书架</a>
+      <a href="#words" data-nav="words"><span class="nav-icon">▧</span>我的生词本<span id="nav-words" class="nav-count">0</span></a>
+      <a href="#insights" data-nav="insights"><span class="nav-icon">▦</span>学习足迹</a>
+    </nav>
+    <div class="sidebar-note"><span class="small-cap">A LITTLE, EVERY DAY</span><p>读懂世界，<br>从一篇开始。</p><div class="note-line"></div><span>让阅读流畅，让积累发生。</span></div>
+    <div class="sidebar-bottom"><span class="local-dot"></span> 本地学习空间<a href="#about">使用指南</a></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div id="breadcrumb">学习空间 <span>/</span> 文章书架</div><div class="topbar-right"><span id="today-label"></span><span class="avatar" aria-label="本地用户">阅</span></div></header>
+    <main id="main" tabindex="-1"><div class="loading">正在打开你的阅读空间…</div></main>
+    <footer>READSCOPE <span>阅读 · 理解 · 记住</span><span>学习数据保存在本机</span></footer>
+  </div>
+  <dialog id="import-dialog" aria-labelledby="import-title">
+    <form id="import-form"><div class="dialog-top"><div><span class="eyebrow">BUILD YOUR LIBRARY</span><h2 id="import-title">带来一篇好文章</h2></div><button type="button" data-close="import-dialog" class="icon-btn" aria-label="关闭导入">×</button></div>
+      <p class="muted">粘贴英文正文，或导入 UTF-8 编码的 .txt 文件。</p>
+      <label>文章标题<input name="title" required maxlength="180" placeholder="给这篇文章一个标题"></label>
+      <div class="form-grid"><label>难度<select name="level"><option value="auto">自动估算（参考）</option>B1</option><option>B2</option><option>C1</option></select></label><label>来源 / 原文链接<input name="source" maxlength="300" placeholder="例如：已获授权的原文链接"></label></div>
+      <label class="file-label">从文本文件获取<input id="text-file" type="file" accept=".txt,text/plain"></label>
+      <label>英文正文<textarea name="body" required rows="8" maxlength="100000" placeholder="至少 20 个英文单词。建议使用空行分隔段落。"></textarea></label>
+      <p class="field-hint">请仅导入你有权使用的内容。自动难度基于句长和长词比例，不是正式 CEFR 测评。</p>
+      <div class="dialog-actions"><button type="button" class="btn secondary" data-close="import-dialog">取消</button><button class="btn primary" type="submit">加入书架</button></div>
+    </form>
+  </dialog>
+  <dialog id="review-dialog" aria-labelledby="review-heading"><div class="dialog-top"><span class="eyebrow" id="review-heading">SPACED REPETITION · 间隔复习</span><button class="icon-btn" data-close="review-dialog" aria-label="关闭复习">×</button></div><div id="review-content"></div></dialog>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title"><h2 id="confirm-title">确认删除？</h2><p id="confirm-text"></p><div class="dialog-actions"><button class="btn secondary" data-close="confirm-dialog">取消</button><button class="btn danger" id="confirm-yes">删除</button></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,2 @@
+# Python 3.10+; runtime uses only the Python standard library.
+# No pip install is required.
